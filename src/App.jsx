@@ -6,7 +6,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 import Servicos from './components/Servicos/Servicos';
 import Solucoes from './components/Solucoes/Solucoes';
-import Contacto from './components/Contacto/Contacto';
+import Contacto from './components/contacto/contacto'
 import Footer from './components/Footer/Footer';
 
 

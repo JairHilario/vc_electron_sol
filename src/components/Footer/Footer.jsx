@@ -34,7 +34,7 @@ function Footer() {
           <p className="text-sm text-gray-500 mt-1 flex items-center justify-center md:justify-start gap-2">
             Desenvolvido por
             <a
-              href="www.linkedin.com/in/jair-hilário-209915320"
+              href="https://www.instagram.com/jair_hilario07/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-orange-500 hover:underline flex items-center gap-1"
